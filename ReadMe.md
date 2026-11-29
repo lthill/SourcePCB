@@ -38,6 +38,12 @@ Suggest looking are ratiometric sensor for characterizaton. https://github.com/l
 - [ ] Software patch for the new sensor
 
 
+## Bring-up Sensor
+**Use NXP MP3H6115AC6T1 for bring-up** (3 V, 15-115 kPa absolute, top port).  Pin-compatible with
+the IC2 pads as drawn (VS 2, GND 3, VOUT 4, pins 1 and 5-8 DNC) - no interposer needed.  Firmware
+sensor model `{15, 115, 0.040, 0.940}`.  Details and checks: `ERRATA_AND_REWORK.md`, E-01
+"Bring-up sensor".  The XGZP6858A needs the PN205 interposer.
+
 ## Demo Sensors
 - XGZP6858A15115KPAL0, 15-115kPa, 5V
 - XGZP6858A15115KPAL033, 15-115kPa, 3.3V
