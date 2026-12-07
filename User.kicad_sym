@@ -4044,7 +4044,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/MPXA6115A.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Datasheets/MPXA6115A.pdf"
 			(at 26.67 -194.92 0)
 			(show_name yes)
 			(do_not_autoplace no)
